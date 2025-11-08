@@ -1,0 +1,17 @@
+{
+  "name": "savari-travel-agency",
+  "version": "1.0.0",
+  "description": "Savari - The Real Travel Mate - Travel Agency Management System",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm run dev",
+    "start": "cd backend && npm run dev",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["travel", "agency", "management"],
+  "author": "GME",
+  "license": "ISC"
+}
+
