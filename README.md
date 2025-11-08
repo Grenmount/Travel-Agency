@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Savari – The Real Travel Mate (v1.0)
 
 A modern, responsive Travel Agency Management Web Application built with React, Node.js, and MongoDB.
@@ -48,3 +49,6 @@ npm run install:all
 
 **Designed by GME**
 
+=======
+# Travel-Agency
+>>>>>>> 74cba0891351cd810d64bc5dd818d49c02331751
